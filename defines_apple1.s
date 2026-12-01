@@ -1,0 +1,24 @@
+; configuration
+CONFIG_2 := 1
+CONFIG_SMALL := 1
+CONFIG_SCRTCH_ORDER := 2
+
+; zero page
+ZP_START1 = $00
+ZP_START2 = $0A
+ZP_START3 = $60
+ZP_START4 = $6B
+
+USR		 := GORESTART ; XXX
+
+; constants
+SPACE_FOR_GOSUB := $3E
+STACK_TOP		:= $FA
+WIDTH			:= 80
+WIDTH2			:= 75
+
+RAMSTART2		:= $0300
+
+;ISCNTC	:= $FFE1
+;MONCOUT	:= $FFEF
+;MONRDKEY := $FFE4
